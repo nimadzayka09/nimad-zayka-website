@@ -1,0 +1,50 @@
+{
+  "haldi pouch.PNG": {
+    "src": "/images/products/haldi-4676f408389f-640.webp",
+    "srcSet": "/images/products/haldi-e5a94a2165a3-320.webp 320w, /images/products/haldi-4676f408389f-640.webp 640w, /images/products/haldi-72063beac682-1200.webp 1200w"
+  },
+  "lal mirchi pouch.PNG": {
+    "src": "/images/products/mirchi-842b07dea9d3-640.webp",
+    "srcSet": "/images/products/mirchi-3b4d30f1b57c-320.webp 320w, /images/products/mirchi-842b07dea9d3-640.webp 640w, /images/products/mirchi-3d3766ab8701-1200.webp 1200w"
+  },
+  "dhaniya pouch.PNG": {
+    "src": "/images/products/dhaniya-84b83b0ac54f-640.webp",
+    "srcSet": "/images/products/dhaniya-4fbeea2fea92-320.webp 320w, /images/products/dhaniya-84b83b0ac54f-640.webp 640w, /images/products/dhaniya-b3f3f5d8a9e4-1200.webp 1200w"
+  },
+  "garam masala box.PNG": {
+    "src": "/images/products/garam-masala-916fae9993eb-640.webp",
+    "srcSet": "/images/products/garam-masala-051296cf426b-320.webp 320w, /images/products/garam-masala-916fae9993eb-640.webp 640w, /images/products/garam-masala-0b2f9c641bb9-1200.webp 1200w"
+  },
+  "mutton masala.PNG": {
+    "src": "/images/products/mutton-masala-1ceca559e621-640.webp",
+    "srcSet": "/images/products/mutton-masala-f813a5976211-320.webp 320w, /images/products/mutton-masala-1ceca559e621-640.webp 640w, /images/products/mutton-masala-1539c7270c22-1200.webp 1200w"
+  },
+  "paneer masala box.PNG": {
+    "src": "/images/products/paneer-masala-786eb4e510be-640.webp",
+    "srcSet": "/images/products/paneer-masala-fc2e10a44187-320.webp 320w, /images/products/paneer-masala-786eb4e510be-640.webp 640w, /images/products/paneer-masala-0ec7c7b53b19-1200.webp 1200w"
+  },
+  "dal bati spices.jpeg": {
+    "src": "/images/products/dal-bati-masala-6612645b72b7-640.webp",
+    "srcSet": "/images/products/dal-bati-masala-c83c13b86571-320.webp 320w, /images/products/dal-bati-masala-6612645b72b7-640.webp 640w, /images/products/dal-bati-masala-88fa0d71bacc-1200.webp 1200w"
+  },
+  "khada masala 250 g jar.jpeg": {
+    "src": "/images/products/khada-masala-0175b289aa98-640.webp",
+    "srcSet": "/images/products/khada-masala-b388bae8d0d4-320.webp 320w, /images/products/khada-masala-0175b289aa98-640.webp 640w, /images/products/khada-masala-aa06f99d97c3-1200.webp 1200w"
+  },
+  "chicken masala.PNG": {
+    "src": "/images/products/chicken-masala-8f2ffb00fb76-640.webp",
+    "srcSet": "/images/products/chicken-masala-62b4e48948d8-320.webp 320w, /images/products/chicken-masala-8f2ffb00fb76-640.webp 640w, /images/products/chicken-masala-e051e105cefb-1200.webp 1200w"
+  },
+  "whole spices 100gram box.jpeg": {
+    "src": "/images/products/whole-spices-3d99d021664f-640.webp",
+    "srcSet": "/images/products/whole-spices-b31478b077fb-320.webp 320w, /images/products/whole-spices-3d99d021664f-640.webp 640w, /images/products/whole-spices-cdb644c422a6-1200.webp 1200w"
+  },
+  "sing dana chutney.PNG": {
+    "src": "/images/products/sing-dana-chutney-c46e2dab2ace-640.webp",
+    "srcSet": "/images/products/sing-dana-chutney-61e00ea67463-320.webp 320w, /images/products/sing-dana-chutney-c46e2dab2ace-640.webp 640w, /images/products/sing-dana-chutney-a073bdb6b5f1-1200.webp 1200w"
+  },
+  "lasun chtney.PNG": {
+    "src": "/images/products/lasun-chutney-d5e3d0ee648f-640.webp",
+    "srcSet": "/images/products/lasun-chutney-491fc710896d-320.webp 320w, /images/products/lasun-chutney-d5e3d0ee648f-640.webp 640w, /images/products/lasun-chutney-709de2a5491a-1200.webp 1200w"
+  }
+}

@@ -1,0 +1,239 @@
+[
+  {
+    "slug": "haldi-powder",
+    "name": "Haldi (Turmeric Powder)",
+    "local_name": "Haldi",
+    "category": "standard_pouch",
+    "short_description": "Sun-kissed Nimadi turmeric, stone-ground to a warm golden powder.",
+    "long_description": "Our Haldi is sourced from select farms along the Narmada valley and sun-dried the traditional Nimadi way. Rich in curcumin, with an earthy aroma and a deep, warm color that brings life to every curry, dal and marinade.",
+    "image": "/static/haldi pouch.PNG",
+    "variants": [
+      {
+        "weight": "100g",
+        "price": 55
+      },
+      {
+        "weight": "200g",
+        "price": 99
+      },
+      {
+        "weight": "500g",
+        "price": 229
+      }
+    ],
+    "tags": [
+      "Pure",
+      "Stone Ground",
+      "Farm Fresh"
+    ],
+    "is_featured": true
+  },
+  {
+    "slug": "mirchi-powder",
+    "name": "Mirchi (Red Chilli Powder)",
+    "local_name": "Mirchi",
+    "category": "standard_pouch",
+    "short_description": "Fiery Nimadi red chillies, slow-dried and ground to a vivid crimson powder.",
+    "long_description": "Hand-picked and naturally sun-dried Nimadi chillies deliver a balanced heat with a gentle smokiness. Perfect for tadka, sabzi and marinades — a crimson pop of flavour from the heart of Madhya Pradesh.",
+    "image": "/static/lal mirchi pouch.PNG",
+    "variants": [
+      {
+        "weight": "100g",
+        "price": 65
+      },
+      {
+        "weight": "200g",
+        "price": 119
+      },
+      {
+        "weight": "500g",
+        "price": 279
+      }
+    ],
+    "tags": [
+      "Spicy",
+      "Sun Dried",
+      "Authentic"
+    ],
+    "is_featured": true
+  },
+  {
+    "slug": "dhaniya-powder",
+    "name": "Dhaniya (Coriander Powder)",
+    "local_name": "Dhaniya",
+    "category": "standard_pouch",
+    "short_description": "Aromatic coriander, roasted light and ground fine for a citrusy depth.",
+    "long_description": "Light-roasted coriander seeds from Nimadi farms, ground fine to preserve their sweet, citrusy aroma. The everyday base note for dals, sabzis and gravies across Indian kitchens.",
+    "image": "/static/dhaniya pouch.PNG",
+    "variants": [
+      {
+        "weight": "100g",
+        "price": 45
+      },
+      {
+        "weight": "200g",
+        "price": 85
+      },
+      {
+        "weight": "500g",
+        "price": 199
+      }
+    ],
+    "tags": [
+      "Aromatic",
+      "Fine Ground"
+    ],
+    "is_featured": true
+  },
+  {
+    "slug": "garam-masala-standard",
+    "name": "Garam Masala",
+    "local_name": "Garam Masala",
+    "category": "standard_pouch",
+    "short_description": "A classic household blend — warm, balanced, ready for every curry.",
+    "long_description": "A time-tested family recipe blending cardamom, cinnamon, clove, cumin, pepper and bay leaf. Warm and balanced, this everyday garam masala lifts any curry, pulao or subzi with Nimadi soul.",
+    "image": "/static/garam masala box.PNG",
+    "variants": [
+      {
+        "weight": "50g",
+        "price": 69
+      },
+      {
+        "weight": "100g",
+        "price": 129
+      }
+    ],
+    "tags": [
+      "Blended",
+      "Everyday"
+    ],
+    "is_featured": true
+  },
+  {
+    "slug": "meat-masala-premium",
+    "name": "Meat Masala — Premium Box",
+    "local_name": "Meat Masala",
+    "category": "premium_box",
+    "short_description": "Robust, slow-blended masala crafted for mutton, chicken and keema.",
+    "long_description": "A bold, slow-ground premium blend of 18 whole spices — built for rich mutton curries, chicken gravies and keema. Packaged in a keepsake box that preserves freshness and aroma.",
+    "image": "/static/mutton masala.PNG",
+    "variants": [
+      {
+        "weight": "20g",
+        "price": 39
+      },
+      {
+        "weight": "50g",
+        "price": 89
+      },
+      {
+        "weight": "100g",
+        "price": 159
+      }
+    ],
+    "tags": [
+      "Premium",
+      "Gift Box",
+      "Non-Veg"
+    ],
+    "is_featured": true
+  },
+  {
+    "slug": "garam-masala-premium",
+    "name": "Garam Masala — Premium Box",
+    "local_name": "Garam Masala",
+    "category": "premium_box",
+    "short_description": "A limited-batch, hand-selected garam masala in a premium gift box.",
+    "long_description": "Our flagship Garam Masala, blended in small batches from hand-selected whole spices. Deeper, warmer and more fragrant than the everyday variant — presented in a premium Nimadi-art box.",
+    "image": "/static/garam masala box.PNG",
+    "variants": [
+      {
+        "weight": "50g",
+        "price": 99
+      },
+      {
+        "weight": "100g",
+        "price": 179
+      }
+    ],
+    "tags": [
+      "Premium",
+      "Hand Blended"
+    ],
+    "is_featured": false
+  },
+  {
+    "slug": "shahi-paneer-masala",
+    "name": "Shahi Paneer Masala — Premium Box",
+    "local_name": "Shahi Paneer",
+    "category": "premium_box",
+    "short_description": "Royal, creamy, mildly sweet — for restaurant-style paneer at home.",
+    "long_description": "A regal blend of cashew-forward spices, cardamom and saffron notes, crafted to deliver rich, creamy, restaurant-style Shahi Paneer. Packed in a premium box for gifting and long shelf life.",
+    "image": "/static/paneer masala box.PNG",
+    "variants": [
+      {
+        "weight": "50g",
+        "price": 95
+      },
+      {
+        "weight": "100g",
+        "price": 169
+      }
+    ],
+    "tags": [
+      "Premium",
+      "Vegetarian",
+      "Rich"
+    ],
+    "is_featured": true
+  },
+  {
+    "slug": "dal-bati-masala",
+    "name": "Dal Bati Masala — Premium Box",
+    "local_name": "Dal Bati",
+    "category": "premium_box",
+    "short_description": "A Nimadi-style masala built for authentic Dal Bati & Baati Chokha.",
+    "long_description": "A regional specialty from Nimad & Malwa — this masala brings the smoky, tangy, slow-simmered depth of traditional Dal Bati. A taste of home, bottled in a premium box.",
+    "image": "/static/dal bati spices.jpeg",
+    "variants": [
+      {
+        "weight": "50g",
+        "price": 89
+      },
+      {
+        "weight": "100g",
+        "price": 159
+      }
+    ],
+    "tags": [
+      "Premium",
+      "Regional",
+      "Traditional"
+    ],
+    "is_featured": true
+  },
+  {
+    "slug": "khada-masala",
+    "name": "Khada Masala — Premium Box",
+    "local_name": "Khada Masala",
+    "category": "premium_box",
+    "short_description": "Whole-spice medley for tadka, pulao, and slow-cooked curries.",
+    "long_description": "A curated mix of whole spices — green cardamom, clove, cinnamon, black cardamom, bay leaf, pepper — for tempering dals, biryanis and slow-cooked curries. Sealed fresh in a premium box.",
+    "image": "/static/khada masala 250 g jar.jpeg",
+    "variants": [
+      {
+        "weight": "50g",
+        "price": 109
+      },
+      {
+        "weight": "100g",
+        "price": 199
+      }
+    ],
+    "tags": [
+      "Premium",
+      "Whole Spice"
+    ],
+    "is_featured": false
+  }
+]

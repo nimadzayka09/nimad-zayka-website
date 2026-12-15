@@ -1,17 +1,18 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { fetchProducts } from "../lib/api";
+import catalogue from "../lib/catalogue.json";
 import { BRAND, JOURNEY_STEPS } from "../lib/brand";
 import ProductCard from "../components/ProductCard";
 import HeroSlider from "../components/HeroSlider";
 
 const Home = () => {
-    const [products, setProducts] = useState([]);
+    const [products, setProducts] = useState(catalogue.filter((p) => p.is_featured));
 
     useEffect(() => {
         fetchProducts({ featured: true })
             .then(setProducts)
-            .catch(() => setProducts([]));
+            .catch(() => {});
     }, []);
 
     return (

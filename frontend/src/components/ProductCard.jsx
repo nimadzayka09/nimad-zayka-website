@@ -1,11 +1,16 @@
 import React, { useState } from "react";
 import { useCart } from "../context/CartContext";
 import { toast } from "sonner";
+import { productImage } from "../lib/productImages";
+import catalogue from "../lib/catalogue.json";
 
 export const ProductCard = ({ product }) => {
     const { addItem } = useCart();
     const [variantIdx, setVariantIdx] = useState(0);
     const variant = product.variants[variantIdx];
+    const image = productImage(product.image);
+    const savedImage = catalogue.find((item) => item.slug === product.slug)?.image;
+    const fallbackImage = savedImage ? productImage(savedImage).src : null;
 
     const add = () => {
         addItem({
@@ -25,10 +30,22 @@ export const ProductCard = ({ product }) => {
         >
             <div className="relative overflow-hidden aspect-square bg-brand-cream">
                 <img
-                    src={product.image}
+                    {...image}
                     alt={product.name}
                     loading="lazy"
-                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    decoding="async"
+                    width="640"
+                    height="640"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    onError={(event) => {
+                        const img = event.currentTarget;
+                        if (fallbackImage && !img.dataset.fallbackApplied) {
+                            img.dataset.fallbackApplied = "true";
+                            img.removeAttribute("srcset");
+                            img.src = fallbackImage;
+                        }
+                    }}
+                    className="h-full w-full object-contain transition-transform duration-700 group-hover:scale-105"
                 />
                 <span className="absolute top-3 left-3 bg-brand-black/80 text-brand-parchment text-[10px] uppercase tracking-widest px-2 py-1">
                     {product.category === "premium_box"
