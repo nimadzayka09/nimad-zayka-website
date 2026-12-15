@@ -1,12 +1,13 @@
 import axios from "axios";
 
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+const BACKEND_URL = (process.env.REACT_APP_BACKEND_URL || "").replace(/\/$/, "");
 export const API = `${BACKEND_URL}/api`;
 
-// Render free-tier backend can cold-start (sleep after ~15 min idle and take
-// 30-60s to wake up). A short default axios timeout would abort that first
-// request before the server ever wakes up, so we give it real breathing room.
+// Keep transactional requests patient because a cold backend can take time to
+// wake up. Public catalogue/settings reads have local fallbacks and should
+// fail quickly so the page stays responsive.
 export const api = axios.create({ baseURL: API, timeout: 45000 });
+const publicApi = axios.create({ baseURL: API, timeout: 10000 });
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -30,14 +31,16 @@ const withRetry = async (fn, { retries = 3, baseDelay = 2000 } = {}) => {
     throw lastError;
 };
 
+const withPublicRetry = (fn) => withRetry(fn, { retries: 1, baseDelay: 500 });
+
 export const fetchProducts = (params = {}) =>
-    withRetry(() => api.get("/products", { params }).then((r) => r.data));
+    withPublicRetry(() => publicApi.get("/products", { params }).then((r) => r.data));
 
 export const fetchProduct = (slug) =>
-    withRetry(() => api.get(`/products/${slug}`).then((r) => r.data));
+    withPublicRetry(() => publicApi.get(`/products/${slug}`).then((r) => r.data));
 
 export const fetchSettings = () =>
-    withRetry(() => api.get("/settings").then((r) => r.data));
+    withPublicRetry(() => publicApi.get("/settings").then((r) => r.data));
 
 export const submitInquiry = (payload) =>
     api.post("/inquiries", payload).then((r) => r.data);

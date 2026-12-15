@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from "react";
 import { fetchProducts } from "../lib/api";
 import ProductCard from "../components/ProductCard";
 import PithoraDivider from "../components/PithoraDivider";
+import catalogue from "../lib/catalogue.json";
 
 const FILTERS = [
     { key: "all", label: "All Spices" },
@@ -10,14 +11,15 @@ const FILTERS = [
 ];
 
 const Products = () => {
-    const [products, setProducts] = useState([]);
-    const [loading, setLoading] = useState(true);
+    const [products, setProducts] = useState(catalogue);
+    const [loading, setLoading] = useState(false);
+    const [offline, setOffline] = useState(false);
     const [filter, setFilter] = useState("all");
 
     useEffect(() => {
-        setLoading(true);
         fetchProducts()
             .then((data) => setProducts(data))
+            .catch(() => setOffline(true))
             .finally(() => setLoading(false));
     }, []);
 
@@ -56,6 +58,7 @@ const Products = () => {
 
             <section className="bg-parchment py-16 lg:py-20">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    {offline && <p role="status" className="mb-5">Showing the saved catalogue. Some live prices or availability may be temporarily unavailable.</p>}
                     <div className="flex flex-wrap gap-2 mb-10">
                         {FILTERS.map((f) => (
                             <button
