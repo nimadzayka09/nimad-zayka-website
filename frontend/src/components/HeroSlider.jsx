@@ -30,14 +30,14 @@ export const HeroSlider = () => {
             data-testid="hero-slider"
             className="relative overflow-hidden bg-brand-black text-brand-parchment"
         >
-            <div className="relative h-[82vh] min-h-[560px] max-h-[820px]">
+            <div className="relative sm:h-[82vh] sm:min-h-[560px] sm:max-h-[820px]">
                 {/* SLIDE IMAGES */}
                 {slides.map((s, i) => (
                     <div
                         key={s.key}
                         data-testid={`hero-slide-${i}`}
                         aria-hidden={i !== idx}
-                        className={`absolute inset-0 transition-opacity duration-[1100ms] ease-out ${
+                        className={`hidden sm:block absolute inset-0 transition-opacity duration-[1100ms] ease-out ${
                             i === idx ? "opacity-100" : "opacity-0"
                         }`}
                     >
@@ -51,8 +51,24 @@ export const HeroSlider = () => {
                     </div>
                 ))}
 
+                {/* Mobile shows the complete image without the desktop cover crop. */}
+                <div
+                    className="sm:hidden relative aspect-[4/3] overflow-hidden bg-brand-black"
+                    aria-hidden="true"
+                >
+                    <img
+                        key={`mobile-hero-${current.key}`}
+                        src={current.image}
+                        alt=""
+                        loading={idx === 0 ? "eager" : "lazy"}
+                        fetchPriority={idx === 0 ? "high" : "auto"}
+                        decoding="async"
+                        className="h-full w-full object-contain"
+                    />
+                </div>
+
                 {/* TEXT OVERLAY — minimal */}
-                <div className="relative z-10 h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-end lg:items-center pb-20 lg:pb-0">
+                <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-end lg:items-center pb-20 pt-6 sm:absolute sm:inset-0 sm:h-full sm:pb-20 sm:pt-0 lg:pb-0">
                     <div className="max-w-2xl">
                         <p
                             key={`kicker-${idx}`}
@@ -105,7 +121,7 @@ export const HeroSlider = () => {
             </div>
 
             {/* CONTROLS */}
-            <div className="absolute top-1/2 left-0 right-0 -translate-y-1/2 z-20 flex items-center justify-between px-3 lg:px-6 pointer-events-none">
+            <div className="absolute top-[clamp(100px,32vw,240px)] sm:top-1/2 left-0 right-0 -translate-y-1/2 z-20 flex items-center justify-between px-3 lg:px-6 pointer-events-none">
                 <button
                     data-testid="hero-prev-btn"
                     onClick={() => go(idx - 1)}
